@@ -29,7 +29,7 @@ const CartItem = ({ onContinueShopping }) => {
     dispatch(
         updateQuantity({
             name: item.name, 
-            quantity: item.quantity++, 
+            quantity: item.quantity + 1, 
         })
     );
   };
@@ -39,7 +39,7 @@ const CartItem = ({ onContinueShopping }) => {
         dispatch(
             updateQuantity({
                 name: item.name, 
-                quantity: item.quantity--, 
+                quantity: item.quantity - 1, 
             })
         );
     } else {
